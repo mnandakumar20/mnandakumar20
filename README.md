@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Nanda👋
 
-<!--
-**mnandakumar20/mnandakumar20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am an aspiring Web Developer with a passion for creating clean, responsive, and user-friendly websites. I am currently learning HTML, CSS, and JavaScript while building projects to strengthen my front-end development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* HTML5
+* CSS3
+* JavaScript (Learning)
+* Git & GitHub
+
+## Projects
+
+* Personal Portfolio Website
+* Resume Website
+* Responsive Web Pages
+
+## Goals
+
+I enjoy learning new technologies and continuously improving my coding skills. My goal is to become a skilled Full-Stack Web Developer and build modern, impactful web applications.
+
+## Connect With Me
+
+* 📧 Email: mnandhukumar909@gmail.com
+* 💼 LinkedIn: https://linkedin.com/in/nanda-kumar-m-8246b031b
+* 🌐 Portfolio:file:///C:/Users/Admin/Desktop/VS%20Code/my-resume/portfolio.html
