@@ -25,4 +25,4 @@ I enjoy learning new technologies and continuously improving my coding skills. M
 
 * 📧 Email: mnandhukumar909@gmail.com
 * 💼 LinkedIn: https://linkedin.com/in/nanda-kumar-m-8246b031b
-* 🌐 Portfolio:file:///C:/Users/Admin/Desktop/VS%20Code/my-resume/portfolio.html
+* 🌐 Portfolio: file:///C:/Users/Admin/Desktop/VS%20Code/my-resume/portfolio.html
