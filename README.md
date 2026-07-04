@@ -8,6 +8,7 @@ I am an aspiring Web Developer with a passion for creating clean, responsive, an
 
 * HTML5
 * CSS3
+* CSS Flex Box
 * JavaScript (Learning)
 * Git & GitHub
 
